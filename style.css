@@ -1,0 +1,234 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap');
+
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+
+body {
+    background-color: #FCFCEB;
+    
+}
+
+.banner {
+    width: 100%;
+    height: 650px;
+    object-fit: cover;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+
+    max-width: 1854px;
+    min-width: 350px;
+
+    
+    
+}
+
+.titulo-primario {
+    text-align: center;
+    padding-top: 100px;
+    font-family: "Kaushan Script", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-size: 40px;
+    
+    
+}
+
+.linha {
+    width: 150px;
+    margin: 10px auto;
+    
+}
+
+.linha-estilo {
+    width: 150px;
+    margin: 20px auto;
+}
+
+p {
+    text-align: center;
+}
+
+
+.opcao-jiu {
+    font-family: "Kushan Script";
+    margin-bottom: 20px;
+    font-size: 35px;
+    text-align: center;
+}
+
+
+
+.imagens-prof  {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.cards  {
+    width: 300px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    
+}
+
+.nome {
+    margin-top: 10px;
+    font-family: "SN Pro", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+  
+}
+
+.titulo-carrosel{
+    text-align: center;
+    font-family: "Kaushan Script";
+    margin-top: 70px;
+}
+
+.carrosel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.slides {
+    position: relative;
+    width: 640px;
+    height: 426px;
+
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+
+    opacity: 0;
+    transition: 0.5s;
+
+
+}
+
+
+
+.ativo {
+    opacity: 1;
+}
+
+#anterior,
+#proximo {
+    padding: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#anterior img,
+#proximo img {
+    width: 40px;
+    height: 40px;
+    
+}
+
+#anterior,
+#proximo {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+/*segunda seção  tentando fazer sozinho com base no carrosel de imagens*/
+
+.carrosel-vd {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.slides-vd {
+    position: relative;
+    width: 640px;
+    height: 426px;
+}
+
+.slide-vd {
+position: absolute;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+
+    opacity: 0;
+    transition: 0.5s;
+}
+.slide-vd-ativo {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    border-radius: 10px;
+
+    opacity: 1;
+}
+
+#anterior-vd img,
+#proximo-vd img {
+    width: 40px;
+    height: 40px;
+    
+}
+
+#anterior-vd,
+#proximo-vd {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.slide-vd,
+.slide-vd-ativo {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.slide-vd {
+    opacity: 0;
+}
+
+.slide-vd-ativo {
+    opacity: 1;
+}
+
+
+footer {
+    background-color: burlywood;
+    margin-top: 35px;
+}
+
+footer a {
+    text-decoration: none;
+    color: black;
+    
+}
+
+footer a:hover {
+        text-decoration: underline;
+}
+
+
+ 
